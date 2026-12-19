@@ -22,4 +22,4 @@ Single HTML file. No install, no sign-up, no CDN, no fonts, no server requests â
 | Watermark | your watermark + red trial watermark | your watermark only (or none) |
 | Everything else | included | included |
 
-Full version: https://polar.sh/receipt2csv
+Full version: https://buy.polar.sh/polar_cl_qBf2UlUkMNubBfwGtsKW6uk4U3ORsEvUcz2Oj1m6bLV
